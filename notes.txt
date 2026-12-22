@@ -1,0 +1,1 @@
+A commit records a snapshot of changes made to a project.
